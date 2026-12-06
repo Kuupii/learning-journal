@@ -14,9 +14,6 @@ By the end of this room, you will be able to:
 - Use Local Users and Groups and Event Viewer to review accounts, account creations and logins.
 - Spot a suspicious account and disable it.
 
-## What I Learned
-
-
 ## Practical Walkthrough
 
 ### Step 1 – Theory
@@ -42,11 +39,11 @@ Buzz, Notice Board
 ![alt text](image3.png)
 - What is the flag you receive after disabling the imposter's account?: 
 There are many accounts in Local Users and Groups...
-> Administrator is a default account
-> Buzz is the intern
-> McSkidy Admin is myself
-> svc_backup is the a backup service
-> vihari is Employee of the month
+    - Administrator is a default account
+    - Buzz is the intern
+    - McSkidy Admin is myself
+    - svc_backup is the a backup service
+    - vihari is Employee of the month
 That leaves Betti and Holly. Betti is suspicious as she is named betti_user and has no description. So I choose to disable Betti's account. 
 ![alt text](image4.png)
 
@@ -58,4 +55,4 @@ THM{b3tt1_d4ngs_l0ck3d_0ut}
 
 ## Reflection
 
-Revision on local user accounts and groups, learnt to identify suspicious accounts
+Revision on local user accounts and groups, to identify suspicious accounts
