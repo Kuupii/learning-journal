@@ -34,7 +34,23 @@ By the end of this room, you will be able to:
 ### Step 2 – Finding the Account that "Shouldn't be There"
 
 - Opened up a site running ElfOS (for the scenario) which shows me a desktop interface I interact with: ![alt text](image.png)
-- 
+- Who is the Employee of the Month?:
+Vihari - found in the mail.
+![alt text](image2.png)
+- Who is the new intern?: 
+Buzz, Notice Board
+![alt text](image3.png)
+- What is the flag you receive after disabling the imposter's account?: 
+There are many accounts in Local Users and Groups...
+> Administrator is a default account
+> Buzz is the intern
+> McSkidy Admin is myself
+> svc_backup is the a backup service
+> vihari is Employee of the month
+That leaves Betti and Holly. Betti is suspicious as she is named betti_user and has no description. So I choose to disable Betti's account. 
+![alt text](image4.png)
+
+THM{b3tt1_d4ngs_l0ck3d_0ut}
 
 ## Tools and Commands
 
@@ -42,5 +58,4 @@ By the end of this room, you will be able to:
 
 ## Reflection
 
-What did I find interesting or difficult?
-How could I apply this knowledge in the real world?
+Revision on local user accounts and groups, learnt to identify suspicious accounts
