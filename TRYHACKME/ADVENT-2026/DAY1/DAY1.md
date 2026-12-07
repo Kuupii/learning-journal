@@ -1,8 +1,10 @@
 # TRYHACKME ADVENT 2026
-# Day 1 – [Room Name]
+# Day 1 – Who's Home?
 
 **Date:** 06/12/2026  
+
 **Room:** Who's Home?
+
 **Topic:** User Accounts - Windows
 
 ## Overview

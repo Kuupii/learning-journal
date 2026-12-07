@@ -2,7 +2,9 @@
 # Day 2 – Key Under the Mat
 
 **Date:** 7/12/2026
+
 **Room:** Key Under the Mat
+
 **Topic:** Password Security
 
 ## Overview
