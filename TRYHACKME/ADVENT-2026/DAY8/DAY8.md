@@ -72,7 +72,6 @@ What is the flag value after logging in to the admin panel's dashboard?: THM{WEB
     - -w wordlist: names to try
     - -x env: looks for .env extensions, any file names
 
-
 ## Reflection
 
 Revision on how to use Gobuster, and main takeaway for me is to remember -x (extension) especially env is a tool that can be used 
