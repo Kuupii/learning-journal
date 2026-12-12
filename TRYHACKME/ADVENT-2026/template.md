@@ -9,10 +9,6 @@
 
 ## Practical Walkthrough
 
-### Step 1 – Theory
-
-### Step 2 – Finding the Account that "Shouldn't be There"
-
 ## Tools and Commands
 
 ## Reflection
