@@ -1,5 +1,5 @@
 # TRYHACKME ADVENT 2026
-# Day X – The PickPockets
+# Day 14 – The PickPockets
 
 **Date:** 23/12/2026
 **Room:** The PickPockets
