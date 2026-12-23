@@ -1,5 +1,5 @@
 # TRYHACKME ADVENT 2026
-# Day 14 – Who Turned Out The Lights?
+# Day 15 – Who Turned Out The Lights?
 
 **Date:** 23/12/2026
 **Room:** Who Turned Out The Lights?
