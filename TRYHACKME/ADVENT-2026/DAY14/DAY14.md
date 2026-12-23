@@ -34,4 +34,7 @@
 
 ## Tools and Commands
 
+- Password manager
+
 ## Reflection
+- Passwords...
